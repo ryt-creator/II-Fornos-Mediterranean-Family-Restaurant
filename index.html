@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Il Forno Mediterranean Family Restaurant | New Redruth, Alberton</title>
+<meta name="description" content="Family-owned Mediterranean and Italian dining at Westpack Lifestyle Centre, Alberton. Book a table or order takeaway on WhatsApp.">
+<meta name="theme-color" content="#181512">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{espresso:'#181512',terra:'#9A3412',gold:'#B45309',cream:'#FAF7F2',line:'#E7E0D5'},fontFamily:{serif:['"Cormorant Garamond"','Georgia','serif'],sans:['"Plus Jakarta Sans"','system-ui','sans-serif']}}}}
+</script>
+<style type="text/tailwindcss">
+@layer components{
+ .wrap{@apply max-w-6xl mx-auto px-5}
+ .h2{@apply font-serif font-bold text-4xl md:text-5xl leading-tight}
+ .btn{@apply inline-flex items-center justify-center min-h-[48px] px-6 py-3 rounded-full font-bold text-center}
+ .field{@apply w-full min-h-[48px] rounded-xl border border-line bg-white px-4 text-base text-espresso}
+}
+section[id]{scroll-margin-top:7.5rem}
+:focus-visible{outline:3px solid #B45309;outline-offset:2px}
+dialog::backdrop{background:rgba(24,21,18,.7)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="bg-cream text-espresso font-sans antialiased pb-24 md:pb-0">
+
+<p class="bg-espresso text-cream text-xs text-center px-4 py-2">Westpack Lifestyle Centre, New Redruth • Safe &amp; Secure Parking • Full Menu Available for Takeaway</p>
+
+<header class="sticky top-0 z-30 bg-cream/85 backdrop-blur-md border-b border-line">
+ <div class="wrap flex items-center justify-between py-2">
+  <a href="#top" class="leading-none"><span class="block font-serif font-bold text-3xl tracking-wide">IL FORNO</span><span class="font-serif italic text-sm text-terra">Mediterranean Family Restaurant</span></a>
+  <a href="#book" class="btn bg-terra text-white text-sm !px-4">Reserve / Order</a>
+ </div>
+ <nav class="wrap flex justify-between md:justify-center md:gap-10 text-sm font-medium border-t border-line">
+  <a href="#specials" class="py-3">Specials</a><a href="#menu" class="py-3">Menu</a><a href="#book" class="py-3">Book a Table</a><a href="#visit" class="py-3">Visit Us</a>
+ </nav>
+</header>
+
+<main id="top">
+<section class="relative bg-espresso text-cream">
+ <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1400&q=70" alt="" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high" onerror="this.remove()">
+ <div class="absolute inset-0 bg-gradient-to-t from-espresso via-espresso/80 to-espresso/50"></div>
+ <div class="wrap relative py-20 md:py-32">
+  <p class="inline-block border border-amber-500/60 text-amber-200 rounded-full px-4 py-2 text-xs font-bold tracking-wide">4.5 STARS ON GOOGLE (1,566+ REVIEWS) • 20 YEARS IN ALBERTON</p>
+  <h1 class="font-serif font-bold text-[clamp(2.6rem,9vw,5rem)] leading-[1.02] max-w-4xl mt-6">Twenty Years of Generous Mediterranean Hospitality in the Heart of Alberton.</h1>
+  <p class="text-lg text-stone-200 max-w-2xl mt-6">Wood-fired pizzas, fresh seafood, slow-cooked lamb and steaks, served with hands-on family care at Westpack Lifestyle Centre.</p>
+  <div class="flex flex-col sm:flex-row gap-3 mt-9">
+   <a href="#book" class="btn bg-terra text-white">Book a Table on WhatsApp</a>
+   <a href="#menu" class="btn border border-cream/60">Order Takeaway Online</a>
+  </div>
+ </div>
+</section>
+
+<section id="specials" class="py-16">
+ <div class="wrap">
+  <h2 class="h2">House specials</h2>
+  <p class="text-stone-600 mt-2">Swipe to see all four.</p>
+  <ul id="specialList" class="flex lg:grid lg:grid-cols-4 gap-4 overflow-x-auto snap-x snap-mandatory mt-7 pb-3"></ul>
+  <ul class="grid md:grid-cols-3 gap-px bg-line border border-line rounded-2xl overflow-hidden mt-6">
+   <li class="bg-white p-5"><h3 class="font-serif font-bold text-2xl text-terra">Mon – Wed Dine-In</h3><p>10% off your entire bill from 17:00.</p></li>
+   <li class="bg-white p-5"><h3 class="font-serif font-bold text-2xl text-terra">Mon – Fri Happy Hour</h3><p>30% off cocktails, 17:00 – 19:00.</p></li>
+   <li class="bg-white p-5"><h3 class="font-serif font-bold text-2xl text-terra">Pensioners’ Appreciation</h3><p>10% standard discount when presenting a SASSA card.</p></li>
+  </ul>
+ </div>
+</section>
+
+<section id="menu" class="bg-white border-y border-line py-16">
+ <div class="wrap">
+  <h2 class="h2">Menu &amp; takeaway order</h2>
+  <p class="text-stone-600 mt-2">Add dishes to your bag, then send the order on WhatsApp for collection.</p>
+  <div id="tabs" class="flex gap-2 overflow-x-auto py-4 mt-3" role="group" aria-label="Menu categories"></div>
+  <div id="menuList" class="grid md:grid-cols-2 gap-x-12"></div>
+ </div>
+</section>
+
+<section id="book" class="bg-espresso text-cream py-16">
+ <div class="wrap grid lg:grid-cols-2 gap-10">
+  <div>
+   <h2 class="h2">Your table, looked after</h2>
+   <ul class="mt-7 text-lg divide-y divide-white/10">
+    <li class="py-4">Hands-on managers on duty at all times</li>
+    <li class="py-4">Wheelchair-accessible seating and parking</li>
+    <li class="py-4">Kids’ menu and high chairs</li>
+    <li class="py-4">Bar and wine list</li>
+    <li class="py-4">Year-end functions and group celebrations</li>
+   </ul>
+  </div>
+  <form id="bookForm" class="bg-cream text-espresso rounded-3xl p-6 grid gap-4">
+   <h3 class="font-serif font-bold text-3xl">Request a reservation</h3>
+   <label class="font-medium">Guest name<input name="guest" required autocomplete="name" class="field mt-1"></label>
+   <div class="grid grid-cols-2 gap-3">
+    <label class="font-medium min-w-0">Date<input name="date" type="date" required class="field mt-1"></label>
+    <label class="font-medium min-w-0">Preferred time<select name="time" required class="field mt-1"></select></label>
+   </div>
+   <label class="font-medium">Party size<select name="size" class="field mt-1"><option>2</option><option>4</option><option>6</option><option>8</option><option value="10+">10+ Group</option></select></label>
+   <label class="font-medium">Occasion / seating preference<select name="pref" class="field mt-1"><option>Indoor</option><option>Outdoor</option><option>Birthday</option><option>Business Lunch</option><option>High Chair Needed</option></select></label>
+   <button class="btn bg-terra text-white">Send booking request on WhatsApp</button>
+   <p class="text-sm text-stone-600">Your table is confirmed once the restaurant replies.</p>
+  </form>
+ </div>
+</section>
+
+<section class="wrap py-16">
+ <h2 class="h2">What Alberton diners say</h2>
+ <p class="mt-2 font-bold text-gold">4.5-star Google rating across 1,566+ reviews</p>
+ <div class="grid md:grid-cols-3 gap-4 mt-7">
+  <article class="bg-white border border-line rounded-2xl p-6"><h3 class="font-serif italic text-2xl">Generous and good value</h3><p class="mt-2">Diners speak of generous portions and value that is hard to beat.</p></article>
+  <article class="bg-white border border-line rounded-2xl p-6"><h3 class="font-serif italic text-2xl">Favourites from the kitchen</h3><p class="mt-2">The wood-fired pizzas, eisbein and prawns stand out in diner feedback.</p></article>
+  <article class="bg-white border border-line rounded-2xl p-6"><h3 class="font-serif italic text-2xl">Warm family service</h3><p class="mt-2">Guests value the welcoming, personal attention of a family-run restaurant.</p></article>
+ </div>
+</section>
+
+<section id="visit" class="border-t border-line bg-white py-16">
+ <div class="wrap grid md:grid-cols-2 gap-10">
+  <div>
+   <h2 class="h2">Visit us</h2>
+   <p id="status" class="inline-block rounded-full px-4 py-2 mt-5 font-bold text-white" role="status"></p>
+   <address class="not-italic text-lg mt-5">Shop 11, Westpack Lifestyle Centre, 57 St Austell Street, New Redruth, Alberton, 1449</address>
+   <div class="flex flex-col sm:flex-row gap-3 mt-6">
+    <a class="btn bg-espresso text-cream" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Il+Forno+Mediterranean+Family+Restaurant+57+St+Austell+St+Alberton">Get Directions on Google Maps</a>
+    <a class="btn border border-espresso" href="tel:+27118691455">Call 011 869 1455</a>
+   </div>
+  </div>
+  <div>
+   <table class="w-full text-left"><caption class="font-serif font-bold text-2xl text-left mb-2">Opening hours</caption>
+    <tbody class="divide-y divide-line">
+     <tr><th class="py-3 font-medium">Monday – Tuesday</th><td class="text-right">11:30 – 20:30</td></tr>
+     <tr><th class="py-3 font-medium">Wednesday – Friday</th><td class="text-right">11:45 – 21:00</td></tr>
+     <tr><th class="py-3 font-medium">Saturday</th><td class="text-right">11:30 – 20:30</td></tr>
+     <tr><th class="py-3 font-medium">Sunday</th><td class="text-right">11:30 – 16:30</td></tr>
+     <tr class="text-terra"><th class="py-3 font-bold">Christmas Day (25 Dec)</th><td class="text-right font-bold">11:30 – 16:00</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="bg-espresso text-cream text-center text-sm px-5 py-8">
+ <p class="font-serif text-2xl">IL FORNO</p>
+ <p class="mt-1">Independent Family-Owned Mediterranean &amp; Italian Dining</p>
+ <a href="https://www.facebook.com/jacoandtony" target="_blank" rel="noopener" class="inline-block py-3 underline">Facebook</a>
+</footer>
+
+<button id="bagFab" type="button" class="hidden fixed right-6 bottom-6 z-30 btn bg-gold text-white shadow-xl"></button>
+
+<div class="md:hidden fixed inset-x-0 bottom-0 z-30 grid grid-cols-2 gap-2 bg-cream border-t border-line px-3 pt-3 pb-[calc(.75rem+env(safe-area-inset-bottom))]">
+ <a href="tel:+27118691455" class="btn border border-espresso text-sm !px-2">Call 011 869 1455</a>
+ <button id="mobileAction" type="button" class="btn bg-terra text-white text-sm !px-2">WhatsApp Book / Order</button>
+</div>
+
+<dialog id="bag" aria-labelledby="bagTitle" class="w-full max-w-lg m-0 mt-auto mx-auto max-h-[90dvh] rounded-t-3xl bg-cream text-espresso p-5">
+ <div class="flex justify-between items-center"><h2 id="bagTitle" class="font-serif font-bold text-3xl">Takeaway bag</h2><button type="button" id="closeBag" class="btn border border-line">Close</button></div>
+ <ul id="bagItems" class="divide-y divide-line my-3"></ul>
+ <p class="flex justify-between text-xl font-bold border-t border-espresso py-3"><span>Total</span><span id="total"></span></p>
+ <form id="orderForm" class="grid gap-3">
+  <label class="font-medium">Collection name<input name="who" required autocomplete="name" class="field mt-1"></label>
+  <label class="font-medium">Notes (sides, pasta choice, collection time)<textarea name="notes" rows="2" class="field mt-1 py-2"></textarea></label>
+  <button id="send" class="btn bg-terra text-white disabled:opacity-40">Send Takeaway Order on WhatsApp</button>
+ </form>
+</dialog>
+
+<script>
+const $=id=>document.getElementById(id);
+const wa=t=>'https://wa.me/27118691455?text='+encodeURIComponent(t);
+const open=t=>window.open(wa(t),'_blank','noopener');
+
+const specials=[
+ ['Surf & Turf Special','R185','200g juicy rump steak and 5 queen prawns with your choice of side.'],
+ ['Slow-Cooked Lamb Shank Pasta','R185','Tender lamb shank cubes in a rich tomato and garlic sauce over spaghetti, fettuccine or penne.'],
+ ['New Lamb Wrap & Fries','R139','Slow-cooked lamb shank cubes, tomato, onion, crisp lettuce and homemade tzatziki with golden fries.'],
+ ['Spicy Prawn Kebabs','R99 (1) / R159 (2)','Grilled spicy prawn skewers on savoury rice with a crunchy Greek salad.']
+];
+$('specialList').innerHTML=specials.map(([n,p,d])=>`<li class="shrink-0 w-[82%] sm:w-80 lg:w-auto snap-start flex flex-col bg-white border border-line border-t-4 border-t-gold rounded-2xl p-5">
+<h3 class="font-serif font-bold text-2xl leading-tight">${n}</h3><p class="font-bold text-xl text-terra mt-2">${p}</p><p class="text-stone-600 mt-2 mb-5">${d}</p>
+<a class="btn mt-auto bg-espresso text-cream text-sm" target="_blank" rel="noopener" href="${wa(`Hello Il Forno, I would like to order the ${n} (${p}).`)}">Claim / Order on WhatsApp</a></li>`).join('');
+
+const cats=['Signature Starters & Focaccia','Chef Specials & Grills','Seafood','Wood-Fired Pizzas & Pastas'];
+const data=[
+`Plain Focaccia:75|Mozzarella & Garlic Focaccia:109|Il Forno Focaccia with Peppadews & Tomato:119|Fegati Di Pollo (Chicken Livers in Port & Cream Sauce):89|Master Antonio (Grilled Chicken Fillet, Melted Feta & Sweet Peppadew Sauce):99|Prawn Ecstasy in Herb Butter & Parmesan:89|Beef Carpaccio:99|IL Forno Snails:95|Steak Fingers (6 Strips):99|Chicken Strips (6 Strips):89|Il Forno Salad:89`,
+`Surf & Turf (200g Rump & 5 Prawns):185|Slow-Cooked Lamb Shank Pasta:185|New Lamb Wrap & Fries:139|Eisbein & Chips:145|Chicken Schnitzel & Cheese Sauce:119`,
+`Grilled Calamari Tubes:155|Spicy Prawn Kebabs (2 Skewers):159|Queen Prawns & Chips or Rice:179|Grilled Kingklip:159`,
+`Il Forno Signature Pizza:139|Margherita:98|Regina:118|Seafood Pizza:149|Classic Lasagne:125`];
+const items=data.flatMap((s,c)=>s.split('|').map(x=>{const [n,p]=x.split(':');return{n,p:+p,c}}));
+const qty={};
+
+function showMenu(f){
+ $('menuList').innerHTML=items.map((m,i)=>f<0||m.c===f?`<div class="flex items-center gap-3 border-b border-line py-3">
+ <p class="flex-1 font-medium">${m.n}<span class="block text-terra font-bold">R${m.p}</span></p>
+ <button type="button" data-add="${i}" aria-label="Add ${m.n}" class="btn border border-terra text-terra !px-4">+ Add</button></div>`:'').join('');
+ $('tabs').innerHTML=['All',...cats].map((c,i)=>`<button type="button" data-f="${i-1}" aria-pressed="${i-1===f}" class="btn shrink-0 text-sm border ${i-1===f?'bg-espresso text-cream border-espresso':'border-line'}">${c}</button>`).join('');
+}
+function totals(){
+ let n=0,t=0;
+ for(const i in qty){n+=qty[i];t+=qty[i]*items[i].p}
+ return{n,t};
+}
+function renderBag(){
+ const {n,t}=totals();
+ $('bagItems').innerHTML=Object.keys(qty).map(i=>`<li class="flex items-center gap-2 py-3"><p class="flex-1">${items[i].n}<span class="block font-bold">R${items[i].p*qty[i]}</span></p>
+ <button type="button" data-q="${i}" data-d="-1" aria-label="Remove one ${items[i].n}" class="w-11 h-11 rounded-full border border-line text-xl">−</button><span class="w-6 text-center">${qty[i]}</span>
+ <button type="button" data-q="${i}" data-d="1" aria-label="Add one ${items[i].n}" class="w-11 h-11 rounded-full border border-line text-xl">+</button></li>`).join('')||'<li class="py-4">Your bag is empty. Add dishes from the menu.</li>';
+ $('total').textContent='R'+t;
+ $('send').disabled=!n;
+ $('bagFab').textContent=`View bag (${n}) • R${t}`;
+ $('bagFab').classList.toggle('md:inline-flex',n>0);
+ $('mobileAction').textContent=n?`View order (${n}) • R${t}`:'WhatsApp Book / Order';
+}
+function change(i,d){qty[i]=(qty[i]||0)+d;if(qty[i]<1)delete qty[i];renderBag()}
+
+$('tabs').onclick=e=>{const b=e.target.closest('[data-f]');if(b)showMenu(+b.dataset.f)};
+$('menuList').onclick=e=>{const b=e.target.closest('[data-add]');if(!b)return;change(b.dataset.add,1);b.textContent='Added';setTimeout(()=>b.textContent='+ Add',900)};
+$('bagItems').onclick=e=>{const b=e.target.closest('[data-q]');if(b)change(b.dataset.q,+b.dataset.d)};
+$('bagFab').onclick=()=>$('bag').showModal();
+$('closeBag').onclick=()=>$('bag').close();
+$('mobileAction').onclick=()=>totals().n?$('bag').showModal():$('book').scrollIntoView();
+$('orderForm').onsubmit=e=>{
+ e.preventDefault();
+ const f=e.target,lines=Object.keys(qty).map(i=>`${qty[i]} x ${items[i].n} - R${qty[i]*items[i].p}`);
+ if(!lines.length)return;
+ open(`TAKEAWAY ORDER - Il Forno\nCollection name: ${f.who.value}\n\n${lines.join('\n')}\n\nTotal: R${totals().t}\nNotes: ${f.notes.value||'None'}`);
+};
+
+/* Hours in minutes after midnight, Sunday first */
+const hours=[[690,990],[690,1230],[690,1230],[705,1260],[705,1260],[705,1260],[690,1230]];
+const hoursFor=d=>d.getUTCMonth()===11&&d.getUTCDate()===25?[690,960]:hours[d.getUTCDay()];
+/* SAST is UTC+2 all year, so shift and read the UTC fields */
+const sast=()=>new Date(Date.now()+72e5);
+const hm=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+
+function status(){
+ const d=sast(),m=d.getUTCHours()*60+d.getUTCMinutes(),[a,b]=hoursFor(d),on=m>=a&&m<b;
+ $('status').textContent=on?`Open Now • closes ${hm(b)}`:m<a?`Currently Closed • opens ${hm(a)}`:'Currently Closed';
+ $('status').className=`inline-block rounded-full px-4 py-2 mt-5 font-bold text-white ${on?'bg-emerald-700':'bg-amber-700'}`;
+}
+
+const form=$('bookForm');
+form.date.min=sast().toISOString().slice(0,10);
+function slots(){
+ const now=sast(),v=form.date.value||form.date.min,d=new Date(v+'T00:00:00Z'),[a,b]=hoursFor(d);
+ let out='';
+ for(let m=Math.ceil(a/15)*15;m<=b-60;m+=30)
+  if(v!==form.date.min||m>now.getUTCHours()*60+now.getUTCMinutes())out+=`<option>${hm(m)}</option>`;
+ form.time.innerHTML=out||'<option value="">No times left, pick another date</option>';
+}
+form.date.onchange=slots;
+form.onsubmit=e=>{
+ e.preventDefault();
+ open(`TABLE RESERVATION REQUEST - Il Forno\nName: ${form.guest.value}\nDate: ${form.date.value}\nTime: ${form.time.value}\nParty size: ${form.size.value}\nPreference: ${form.pref.value}\n\nPlease confirm availability.`);
+};
+
+showMenu(-1);renderBag();slots();status();setInterval(status,60000);
+</script>
+</body>
+</html>
